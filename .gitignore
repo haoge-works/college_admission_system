@@ -1,0 +1,15 @@
+﻿venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+server.log
+tmp_out2.txt
+scripts/ocr_env/
+backups/
+article_sample.bin
+.claude/
+
+data/admission.db
+
+data/admission.db.bak

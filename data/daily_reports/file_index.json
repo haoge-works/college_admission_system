@@ -1,0 +1,848 @@
+[
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年7月10日录取日报-2023年国家优师专项录取情况统计表（文史类）.pdf",
+    "filename": "2023年7月10日录取日报-2023年国家优师专项录取情况统计表（文史类）.pdf",
+    "year": 2023,
+    "type": "special",
+    "size": 287351,
+    "source_tag": null,
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年7月10日录取日报-2023年地方优师专项录取情况统计表（文史类）.pdf",
+    "filename": "2023年7月10日录取日报-2023年地方优师专项录取情况统计表（文史类）.pdf",
+    "year": 2023,
+    "type": "special",
+    "size": 280242,
+    "source_tag": null,
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年7月13日普高录取日报.pdf",
+    "filename": "2023年7月13日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 92538,
+    "source_tag": "本地PDF_日报_2023年7月13日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年7月15日普高录取日报-2023年免费医学生和免费师范生录取情况统计表（文史类）.pdf",
+    "filename": "2023年7月15日普高录取日报-2023年免费医学生和免费师范生录取情况统计表（文史类）.pdf",
+    "year": 2023,
+    "type": "special",
+    "size": 199395,
+    "source_tag": null,
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年7月15日普高录取日报-2023年免费医学生和免费师范生录取情况统计表（理工类）.pdf",
+    "filename": "2023年7月15日普高录取日报-2023年免费医学生和免费师范生录取情况统计表（理工类）.pdf",
+    "year": 2023,
+    "type": "special",
+    "size": 197518,
+    "source_tag": null,
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年7月15日普高录取日报.pdf",
+    "filename": "2023年7月15日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 136501,
+    "source_tag": "本地PDF_日报_2023年7月15日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年7月16日普高录取日报.pdf",
+    "filename": "2023年7月16日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 103853,
+    "source_tag": "本地PDF_日报_2023年7月16日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年7月18日普高录取日报.pdf",
+    "filename": "2023年7月18日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 61876,
+    "source_tag": "本地PDF_日报_2023年7月18日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年7月21日普高录取日报.pdf",
+    "filename": "2023年7月21日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 193954,
+    "source_tag": "本地PDF_日报_2023年7月21日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年7月22日普高录取日报.pdf",
+    "filename": "2023年7月22日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 237627,
+    "source_tag": "本地PDF_日报_2023年7月22日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年7月23日普高录取日报.pdf",
+    "filename": "2023年7月23日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 153402,
+    "source_tag": "本地PDF_日报_2023年7月23日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年7月25日普高录取日报.pdf",
+    "filename": "2023年7月25日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 151004,
+    "source_tag": "本地PDF_日报_2023年7月25日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年7月26日普高录取日报.pdf",
+    "filename": "2023年7月26日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 146140,
+    "source_tag": "本地PDF_日报_2023年7月26日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年7月27日普高录取日报.pdf",
+    "filename": "2023年7月27日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 97235,
+    "source_tag": "本地PDF_日报_2023年7月27日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年7月28日普高录取日报.pdf",
+    "filename": "2023年7月28日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 156459,
+    "source_tag": "本地PDF_日报_2023年7月28日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年7月29日普高录取日报.pdf",
+    "filename": "2023年7月29日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 65754,
+    "source_tag": "本地PDF_日报_2023年7月29日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年7月30日普高录取日报.pdf",
+    "filename": "2023年7月30日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 54734,
+    "source_tag": "本地PDF_日报_2023年7月30日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年8月10日普高录取日报.pdf",
+    "filename": "2023年8月10日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 132806,
+    "source_tag": "本地PDF_日报_2023年8月10日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年8月12日普高录取日报.pdf",
+    "filename": "2023年8月12日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 148639,
+    "source_tag": "本地PDF_日报_2023年8月12日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年8月13日普高录取日报.pdf",
+    "filename": "2023年8月13日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 75923,
+    "source_tag": "本地PDF_日报_2023年8月13日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年8月14日普高录取日报.pdf",
+    "filename": "2023年8月14日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 73685,
+    "source_tag": "本地PDF_日报_2023年8月14日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年8月15日普高录取日报.pdf",
+    "filename": "2023年8月15日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 349382,
+    "source_tag": "本地PDF_日报_2023年8月15日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年8月16日普高录取日报.pdf",
+    "filename": "2023年8月16日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 324136,
+    "source_tag": "本地PDF_日报_2023年8月16日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年8月17日普高录取日报.pdf",
+    "filename": "2023年8月17日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 79317,
+    "source_tag": "本地PDF_日报_2023年8月17日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年8月19日普高录取日报.pdf",
+    "filename": "2023年8月19日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 60317,
+    "source_tag": "本地PDF_日报_2023年8月19日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年8月21日普高录取日报.pdf",
+    "filename": "2023年8月21日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 271983,
+    "source_tag": "本地PDF_日报_2023年8月21日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年8月24日普高录取日报.pdf",
+    "filename": "2023年8月24日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 233517,
+    "source_tag": "本地PDF_日报_2023年8月24日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年8月2日普高录取日报.pdf",
+    "filename": "2023年8月2日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 369358,
+    "source_tag": "本地PDF_日报_2023年8月2日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年8月3日普高录取日报.pdf",
+    "filename": "2023年8月3日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 314377,
+    "source_tag": "本地PDF_日报_2023年8月3日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年8月4日普高录取日报.pdf",
+    "filename": "2023年8月4日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 75926,
+    "source_tag": "本地PDF_日报_2023年8月4日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年8月7日普高录取日报.pdf",
+    "filename": "2023年8月7日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 302858,
+    "source_tag": "本地PDF_日报_2023年8月7日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2023年高考数据收集\\2023年8月9日普高录取日报.pdf",
+    "filename": "2023年8月9日普高录取日报.pdf",
+    "year": 2023,
+    "type": "toudang",
+    "size": 128813,
+    "source_tag": "本地PDF_日报_2023年8月9日普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年7月11日录取日报1-2024年免费医学生和免费师范生录取情况统计表(文史类）.pdf",
+    "filename": "2024年7月11日录取日报1-2024年免费医学生和免费师范生录取情况统计表(文史类）.pdf",
+    "year": 2024,
+    "type": "special",
+    "size": 230760,
+    "source_tag": null,
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年7月11日录取日报2-2024年免费医学生和免费师范生录取情况统计表(理工类）.pdf",
+    "filename": "2024年7月11日录取日报2-2024年免费医学生和免费师范生录取情况统计表(理工类）.pdf",
+    "year": 2024,
+    "type": "special",
+    "size": 221260,
+    "source_tag": null,
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年7月13日 普高录取日报.pdf",
+    "filename": "2024年7月13日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 90811,
+    "source_tag": "本地PDF_日报_2024年7月13日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年7月15日 普高录取日报.pdf",
+    "filename": "2024年7月15日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 95746,
+    "source_tag": "本地PDF_日报_2024年7月15日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年7月16日 普高录取日报.pdf",
+    "filename": "2024年7月16日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 158306,
+    "source_tag": "本地PDF_日报_2024年7月16日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年7月18日 普高录取日报.pdf",
+    "filename": "2024年7月18日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 148978,
+    "source_tag": "本地PDF_日报_2024年7月18日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年7月23日 普高录取日报.pdf",
+    "filename": "2024年7月23日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 197071,
+    "source_tag": "本地PDF_日报_2024年7月23日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年7月24日 普高录取日报.pdf",
+    "filename": "2024年7月24日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 207153,
+    "source_tag": "本地PDF_日报_2024年7月24日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年7月25日 普高录取日报.pdf",
+    "filename": "2024年7月25日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 152353,
+    "source_tag": "本地PDF_日报_2024年7月25日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年7月27日 普高录取日报.pdf",
+    "filename": "2024年7月27日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 228151,
+    "source_tag": "本地PDF_日报_2024年7月27日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年7月29日 普高录取日报.pdf",
+    "filename": "2024年7月29日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 131093,
+    "source_tag": "本地PDF_日报_2024年7月29日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年7月30日 普高录取日报.pdf",
+    "filename": "2024年7月30日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 150212,
+    "source_tag": "本地PDF_日报_2024年7月30日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年7月9日录取日报-2024年国家优师专项录取情况统计表（文史类）.pdf",
+    "filename": "2024年7月9日录取日报-2024年国家优师专项录取情况统计表（文史类）.pdf",
+    "year": 2024,
+    "type": "special",
+    "size": 56403,
+    "source_tag": null,
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年7月9日录取日报-2024年国家优师专项录取情况统计表（理工类）.pdf",
+    "filename": "2024年7月9日录取日报-2024年国家优师专项录取情况统计表（理工类）.pdf",
+    "year": 2024,
+    "type": "special",
+    "size": 61387,
+    "source_tag": null,
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年7月9日录取日报-2024年地方优师专项录取情况统计表（文史类）.pdf",
+    "filename": "2024年7月9日录取日报-2024年地方优师专项录取情况统计表（文史类）.pdf",
+    "year": 2024,
+    "type": "special",
+    "size": 65102,
+    "source_tag": null,
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年7月9日录取日报-2024年地方优师专项录取情况统计表（理工类）.pdf",
+    "filename": "2024年7月9日录取日报-2024年地方优师专项录取情况统计表（理工类）.pdf",
+    "year": 2024,
+    "type": "special",
+    "size": 308420,
+    "source_tag": null,
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年8月11日 普高录取日报.pdf",
+    "filename": "2024年8月11日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 185860,
+    "source_tag": "本地PDF_日报_2024年8月11日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年8月13日 普高录取日报.pdf",
+    "filename": "2024年8月13日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 214729,
+    "source_tag": "本地PDF_日报_2024年8月13日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年8月14日 普高录取日报.pdf",
+    "filename": "2024年8月14日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 113224,
+    "source_tag": "本地PDF_日报_2024年8月14日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年8月15日 普高录取日报.pdf",
+    "filename": "2024年8月15日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 115228,
+    "source_tag": "本地PDF_日报_2024年8月15日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年8月16日 普高录取日报.pdf",
+    "filename": "2024年8月16日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 101816,
+    "source_tag": "本地PDF_日报_2024年8月16日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年8月18日 普高录取日报.pdf",
+    "filename": "2024年8月18日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 237258,
+    "source_tag": "本地PDF_日报_2024年8月18日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年8月19日 普高录取日报.pdf",
+    "filename": "2024年8月19日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 365201,
+    "source_tag": "本地PDF_日报_2024年8月19日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年8月1日 普高录取日报.pdf",
+    "filename": "2024年8月1日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 73249,
+    "source_tag": "本地PDF_日报_2024年8月1日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年8月20日 普高录取日报.pdf",
+    "filename": "2024年8月20日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 152171,
+    "source_tag": "本地PDF_日报_2024年8月20日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年8月21日 普高录取日报.pdf",
+    "filename": "2024年8月21日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 91534,
+    "source_tag": "本地PDF_日报_2024年8月21日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年8月23日 普高录取日报.pdf",
+    "filename": "2024年8月23日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 295270,
+    "source_tag": "本地PDF_日报_2024年8月23日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年8月25日 普高录取日报.pdf",
+    "filename": "2024年8月25日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 415353,
+    "source_tag": "本地PDF_日报_2024年8月25日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年8月26日 普高录取日报.pdf",
+    "filename": "2024年8月26日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 85452,
+    "source_tag": "本地PDF_日报_2024年8月26日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年8月3日 普高录取日报.pdf",
+    "filename": "2024年8月3日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 579634,
+    "source_tag": "本地PDF_日报_2024年8月3日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年8月4日 普高录取日报.pdf",
+    "filename": "2024年8月4日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 357472,
+    "source_tag": "本地PDF_日报_2024年8月4日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年8月5日 普高录取日报.pdf",
+    "filename": "2024年8月5日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 207192,
+    "source_tag": "本地PDF_日报_2024年8月5日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年8月6日 普高录取日报.pdf",
+    "filename": "2024年8月6日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 17123,
+    "source_tag": "本地PDF_日报_2024年8月6日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年8月8日 普高录取日报.pdf",
+    "filename": "2024年8月8日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 288645,
+    "source_tag": "本地PDF_日报_2024年8月8日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\2024年8月9日 普高录取日报.pdf",
+    "filename": "2024年8月9日 普高录取日报.pdf",
+    "year": 2024,
+    "type": "toudang",
+    "size": 124180,
+    "source_tag": "本地PDF_日报_2024年8月9日 普高录取日报",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\云南省2024年第七轮征集志愿招生计划.pdf",
+    "filename": "云南省2024年第七轮征集志愿招生计划.pdf",
+    "year": 2024,
+    "type": "supplementary",
+    "size": 345997,
+    "source_tag": "本地PDF_征集_云南省2024年第七轮征集志愿招生计划",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\云南省2024年第三轮征集志愿招生计划.pdf",
+    "filename": "云南省2024年第三轮征集志愿招生计划.pdf",
+    "year": 2024,
+    "type": "supplementary",
+    "size": 231429,
+    "source_tag": "本地PDF_征集_云南省2024年第三轮征集志愿招生计划",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\云南省2024年第二轮征集志愿招生计划.pdf",
+    "filename": "云南省2024年第二轮征集志愿招生计划.pdf",
+    "year": 2024,
+    "type": "supplementary",
+    "size": 4385915,
+    "source_tag": "本地PDF_征集_云南省2024年第二轮征集志愿招生计划",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\云南省2024年第五轮征集志愿招生计划（三校生）.pdf",
+    "filename": "云南省2024年第五轮征集志愿招生计划（三校生）.pdf",
+    "year": 2024,
+    "type": "supplementary",
+    "size": 142652,
+    "source_tag": "本地PDF_征集_云南省2024年第五轮征集志愿招生计划（三校生）",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\云南省2024年第五轮征集志愿招生计划（文史类）.pdf",
+    "filename": "云南省2024年第五轮征集志愿招生计划（文史类）.pdf",
+    "year": 2024,
+    "type": "supplementary",
+    "size": 364621,
+    "source_tag": "本地PDF_征集_云南省2024年第五轮征集志愿招生计划（文史类）",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\云南省2024年第五轮征集志愿招生计划（理工类）.pdf",
+    "filename": "云南省2024年第五轮征集志愿招生计划（理工类）.pdf",
+    "year": 2024,
+    "type": "supplementary",
+    "size": 458325,
+    "source_tag": "本地PDF_征集_云南省2024年第五轮征集志愿招生计划（理工类）",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\云南省2024年第五轮征集志愿招生计划（艺术类）.pdf",
+    "filename": "云南省2024年第五轮征集志愿招生计划（艺术类）.pdf",
+    "year": 2024,
+    "type": "supplementary",
+    "size": 256008,
+    "source_tag": "本地PDF_征集_云南省2024年第五轮征集志愿招生计划（艺术类）",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\云南省2024年第八轮征集志愿招生计划.pdf",
+    "filename": "云南省2024年第八轮征集志愿招生计划.pdf",
+    "year": 2024,
+    "type": "supplementary",
+    "size": 129940,
+    "source_tag": "本地PDF_征集_云南省2024年第八轮征集志愿招生计划",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\云南省2024年第六轮征集志愿招生计划（三校生）.pdf",
+    "filename": "云南省2024年第六轮征集志愿招生计划（三校生）.pdf",
+    "year": 2024,
+    "type": "supplementary",
+    "size": 141625,
+    "source_tag": "本地PDF_征集_云南省2024年第六轮征集志愿招生计划（三校生）",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\云南省2024年第六轮征集志愿招生计划（文史类）.pdf",
+    "filename": "云南省2024年第六轮征集志愿招生计划（文史类）.pdf",
+    "year": 2024,
+    "type": "supplementary",
+    "size": 279486,
+    "source_tag": "本地PDF_征集_云南省2024年第六轮征集志愿招生计划（文史类）",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\云南省2024年第六轮征集志愿招生计划（理工类）.pdf",
+    "filename": "云南省2024年第六轮征集志愿招生计划（理工类）.pdf",
+    "year": 2024,
+    "type": "supplementary",
+    "size": 334501,
+    "source_tag": "本地PDF_征集_云南省2024年第六轮征集志愿招生计划（理工类）",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\云南省2024年第六轮征集志愿招生计划（艺术体育类）.pdf",
+    "filename": "云南省2024年第六轮征集志愿招生计划（艺术体育类）.pdf",
+    "year": 2024,
+    "type": "supplementary",
+    "size": 227043,
+    "source_tag": "本地PDF_征集_云南省2024年第六轮征集志愿招生计划（艺术体育类）",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\云南省2024年第四轮征集志愿招生计划.pdf",
+    "filename": "云南省2024年第四轮征集志愿招生计划.pdf",
+    "year": 2024,
+    "type": "supplementary",
+    "size": 145184,
+    "source_tag": "本地PDF_征集_云南省2024年第四轮征集志愿招生计划",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2024年高考数据收集\\云南省2024年首轮征集志愿招生计划.pdf",
+    "filename": "云南省2024年首轮征集志愿招生计划.pdf",
+    "year": 2024,
+    "type": "supplementary",
+    "size": 324716,
+    "source_tag": "本地PDF_征集_云南省2024年首轮征集志愿招生计划",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2025年高考数据收集\\云南省2025年第七轮征集志愿招生计划.pdf",
+    "filename": "云南省2025年第七轮征集志愿招生计划.pdf",
+    "year": 2025,
+    "type": "supplementary",
+    "size": 130804,
+    "source_tag": "本地PDF_征集_云南省2025年第七轮征集志愿招生计划",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2025年高考数据收集\\云南省2025年第三轮征集志愿招生计划(体育类）.pdf",
+    "filename": "云南省2025年第三轮征集志愿招生计划(体育类）.pdf",
+    "year": 2025,
+    "type": "supplementary",
+    "size": 153808,
+    "source_tag": "本地PDF_征集_云南省2025年第三轮征集志愿招生计划(体育类）",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2025年高考数据收集\\云南省2025年第三轮征集志愿招生计划(历史类）.pdf",
+    "filename": "云南省2025年第三轮征集志愿招生计划(历史类）.pdf",
+    "year": 2025,
+    "type": "supplementary",
+    "size": 421609,
+    "source_tag": "本地PDF_征集_云南省2025年第三轮征集志愿招生计划(历史类）",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2025年高考数据收集\\云南省2025年第三轮征集志愿招生计划(物理类）.pdf",
+    "filename": "云南省2025年第三轮征集志愿招生计划(物理类）.pdf",
+    "year": 2025,
+    "type": "supplementary",
+    "size": 643898,
+    "source_tag": "本地PDF_征集_云南省2025年第三轮征集志愿招生计划(物理类）",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2025年高考数据收集\\云南省2025年第三轮征集志愿招生计划(艺术类）.pdf",
+    "filename": "云南省2025年第三轮征集志愿招生计划(艺术类）.pdf",
+    "year": 2025,
+    "type": "supplementary",
+    "size": 270233,
+    "source_tag": "本地PDF_征集_云南省2025年第三轮征集志愿招生计划(艺术类）",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2025年高考数据收集\\云南省2025年第二轮征集志愿招生计划.pdf",
+    "filename": "云南省2025年第二轮征集志愿招生计划.pdf",
+    "year": 2025,
+    "type": "supplementary",
+    "size": 200936,
+    "source_tag": "本地PDF_征集_云南省2025年第二轮征集志愿招生计划",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2025年高考数据收集\\云南省2025年第五轮征集志愿招生计划.pdf",
+    "filename": "云南省2025年第五轮征集志愿招生计划.pdf",
+    "year": 2025,
+    "type": "supplementary",
+    "size": 478922,
+    "source_tag": "本地PDF_征集_云南省2025年第五轮征集志愿招生计划",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2025年高考数据收集\\云南省2025年第六轮征集志愿招生计划.pdf",
+    "filename": "云南省2025年第六轮征集志愿招生计划.pdf",
+    "year": 2025,
+    "type": "supplementary",
+    "size": 350845,
+    "source_tag": "本地PDF_征集_云南省2025年第六轮征集志愿招生计划",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2025年高考数据收集\\云南省2025年第四轮征集志愿招生计划(体育类）.pdf",
+    "filename": "云南省2025年第四轮征集志愿招生计划(体育类）.pdf",
+    "year": 2025,
+    "type": "supplementary",
+    "size": 135957,
+    "source_tag": "本地PDF_征集_云南省2025年第四轮征集志愿招生计划(体育类）",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2025年高考数据收集\\云南省2025年第四轮征集志愿招生计划(历史类）.pdf",
+    "filename": "云南省2025年第四轮征集志愿招生计划(历史类）.pdf",
+    "year": 2025,
+    "type": "supplementary",
+    "size": 314348,
+    "source_tag": "本地PDF_征集_云南省2025年第四轮征集志愿招生计划(历史类）",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2025年高考数据收集\\云南省2025年第四轮征集志愿招生计划(物理类）.pdf",
+    "filename": "云南省2025年第四轮征集志愿招生计划(物理类）.pdf",
+    "year": 2025,
+    "type": "supplementary",
+    "size": 470197,
+    "source_tag": "本地PDF_征集_云南省2025年第四轮征集志愿招生计划(物理类）",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2025年高考数据收集\\云南省2025年第四轮征集志愿招生计划(艺术类）.pdf",
+    "filename": "云南省2025年第四轮征集志愿招生计划(艺术类）.pdf",
+    "year": 2025,
+    "type": "supplementary",
+    "size": 247987,
+    "source_tag": "本地PDF_征集_云南省2025年第四轮征集志愿招生计划(艺术类）",
+    "parsed": false
+  },
+  {
+    "path": "E:\\高考数据收集\\2025年高考数据收集\\云南省2025年首轮征集志愿招生计划.pdf",
+    "filename": "云南省2025年首轮征集志愿招生计划.pdf",
+    "year": 2025,
+    "type": "supplementary",
+    "size": 186785,
+    "source_tag": "本地PDF_征集_云南省2025年首轮征集志愿招生计划",
+    "parsed": false
+  }
+]

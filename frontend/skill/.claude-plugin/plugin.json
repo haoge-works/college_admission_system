@@ -1,0 +1,14 @@
+{
+  "name": "college-admission-expert",
+  "version": "1.0.0",
+  "description": "高考志愿填报专家 — 基于云南省真实录取数据，提供院校查询、志愿验证、录取模拟和专业推荐",
+  "author": "opencode",
+  "skills": [
+    {
+      "name": "college-admission-assistant",
+      "description": "高考志愿填报辅助 — 查询院校、分析数据、验证志愿、模拟录取",
+      "prompt_file": "skills/college_admission.md",
+      "tools": ["bash", "webfetch", "read", "grep", "glob"]
+    }
+  ]
+}

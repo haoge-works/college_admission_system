@@ -1,0 +1,116 @@
+=== CATEGORIES in toudang_lines ===
+理工                             3,511
+文史                             3,108
+
+=== CATEGORIES in enrollment_plans ===
+理工                             3,570
+文史                             3,213
+历史类                            38
+艺术                             32
+三校生                            8
+艺术统考美术与设 计类                    6
+艺术统考播音与主 持类                    4
+体育                             3
+三校生艺术类                         3
+艺术统考舞蹈类                        2
+三校生经济管理类                       2
+艺术统考音乐表演 （声乐）                  1
+艺术统考音乐教育 （声乐主项）                1
+艺术统考表（导） 演类（戏剧影视导 演）           1
+三校生计算机信息 类                     1
+三校生水利水电类                       1
+三校生教育类                         1
+三校生护理类                         1
+三校生体育类                         1
+
+=== CATEGORIES in supplementary_recruitments (top 15) ===
+理工                             5,680
+文史                             2,805
+艺术                             186
+艺术统考美术与设计类                     157
+三校生                            119
+体育                             43
+艺术统考舞蹈类                        39
+艺术统考美术与设计 类                    32
+艺术统考播音与主持类                     24
+艺术统考音乐表演（声 乐）                  19
+艺术统考美术与设 计类                    11
+艺术统考播音与主持 类                    10
+艺术统考表（导）演类 （戏剧影视表演）            10
+艺术统考音乐表演（器 乐）                  9
+艺术统考音乐教育（声乐 主项）                6
+
+=== CATEGORIES in major_score_lines ===
+理工                             149
+文史                             122
+历史类                            38
+
+=== CATEGORIES in score_rank_segments ===
+理工                             1,534
+文史                             1,441
+
+=== CATEGORIES in prediction_log ===
+理工                             11,894
+文史                             3,032
+
+=== BATCHES ===
+提前批                            tiqian               level=1
+国家专项                           guojia_zhuanxiang    level=2
+地方专项                           difang_zhuanxiang    level=3
+高校专项                           gaoxiao_zhuanxiang   level=4
+一本                             yiben                level=10
+一本预科                           yiben_yuke           level=11
+二本                             erben                level=20
+二本预科                           erben_yuke           level=21
+专科                             zhuanke              level=30
+专科预科                           zhuanke_yuke         level=31
+本科批B段                          benkepiB             level=1
+特殊类型招生控制线                      special_type         level=6
+少数民族预科                         shaoshuminzuyuke     level=None
+
+=== COLLEGE LEVELS ===
+普通                             1,691
+省重点                            258
+211                            74
+985                            39
+双一流                            18
+
+=== COLLEGE NATURE ===
+(null)                         986
+公办                             856
+民办                             238
+
+=== TOUDANG_LINES BATCH DISTRIBUTION ===
+二本                             2,556
+专科                             2,411
+一本                             1,309
+一本预科                           237
+提前批                            100
+本科批B段                          6
+
+=== UNIQUE COLLEGES IN TOUDANG_LINES ===
+  1,804
+
+=== COLLEGES PER YEAR IN TOUDANG_LINES ===
+  distinct colleges in 2023: 1642
+  distinct colleges in 2024: 1770
+  distinct colleges in 2025: 5
+
+=== TOUDANG_LINES - colleges with ALL 3 years (2023-2025) ===
+  colleges with all 3 years: 5
+
+=== ENROLLMENT_PLANS BY YEAR ===
+  2023: 3,119 rows, 1642 distinct colleges
+  2024: 3,674 rows, 1822 distinct colleges
+  2025: 96 rows, 2 distinct colleges
+
+=== SUPPLEMENTARY BY YEAR ===
+  2024: 3,854 rows, 377 distinct colleges
+  2025: 5,346 rows, 433 distinct colleges
+
+=== MAJOR_SCORE_LINES BY YEAR + CATEGORY ===
+  2023 文史                             20 rows, 1 colleges, 18 majors
+  2024 文史                             20 rows, 1 colleges, 18 majors
+  2025 历史类                            38 rows, 1 colleges, 38 majors
+  2025 文史                             82 rows, 3 colleges, 49 majors
+  2025 理工                             149 rows, 2 colleges, 112 majors
